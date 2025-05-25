@@ -1,1 +1,1 @@
-Welcome to the writing-portfolio wiki!
+Welcome to Jen's writing portfolio wiki!
